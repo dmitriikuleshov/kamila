@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PixelEaters</string>
+    <string name="nav_contacts">Контакты</string>
+    <string name="contacts_title">Контакты</string>
+    <string name="search_hint">Поиск</string>
+    <string name="add_contact">Добавить контакт</string>
+    <string name="contact_avatar_description">Аватар контакта</string>
+    <string name="tag_format">#%1$s</string>
+    <string name="loading">Загрузка…</string>
+    <string name="error_occurred">Произошла ошибка</string>
+    <string name="retry">Повторить</string>
+    <string name="empty_contacts">Нет контактов</string>
+    <string name="empty_state_description">Список пуст</string>
+    <string name="back_button_description">Назад</string>
+    <string name="search_button_description">Поиск</string>
+    <string name="notifications_button_description">Уведомления</string>
+    <string name="profile_button_description">Профиль</string>
+    <string name="fab_add_description">Добавить</string>
+    <string name="calendar_icon_description">Календарь</string>
+    <string name="clock_icon_description">Время</string>
+</resources>
